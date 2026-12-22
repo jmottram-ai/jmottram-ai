@@ -6,14 +6,15 @@ I have spent 20+ years running parts, service, and customer support operations f
 
 ## What I'm Building (90-Day Applied AI Portfolio)
 
-Dec 21, 2026 – Mar 20, 2027 · Four public repos · Synthetic or public data only · Live demos that cost $0 to try (Demo Mode / BYOK)
+Dec 21, 2026 – Mar 20, 2027 · Public repos · Synthetic or public data only · Live demos that cost $0 to try (Demo Mode / BYOK)
 
 | # | Repo | What it does | Status |
 |---|------|--------------|--------|
-| 1 | **[Service Ticket & Quote Triage App](https://github.com/jmottram-ai/service-ticket-triage-ai)** | Turns messy customer emails, breakdown reports, and quote requests into structured triage: priority, category, probable parts, next action, and a draft reply. Runs on Cloudflare Workers. | ✅ Live on GitHub |
-| 2 | **Parts & Service Manual RAG Assistant** | Answers parts and service questions from manuals, citing the source passages so a counter or service advisor can check every answer. | 📋 Planned |
-| 3 | **Operations KPI Briefing Pipeline** | Scheduled pipeline that turns parts and service KPI data into a short weekly briefing for managers, with anomaly flags. | 📋 Planned |
-| 4 | **Parts & Work-Order MCP Server / Eval Harness** | MCP server that exposes synthetic parts catalog and work-order tools to agents, plus an evaluation harness that scores tool use and output quality. | 📋 Planned |
+| 1 | **[Service Ticket & Quote Triage App](https://github.com/jmottram-ai/service-ticket-triage-ai)** | Turns messy customer emails, breakdown reports, and quote requests into structured triage: priority, category, probable parts, next action, and a draft reply. Runs on Cloudflare Workers. | ✅ Live · [Live demo](https://service-ticket-triage-ai.apexridepartners.workers.dev) |
+| 2 | **[Territory & Aftermarket Coverage Map AI](https://github.com/jmottram-ai/territory-coverage-map-ai)** | Interactive US coverage map for a parts & service territory: filter by region, risk, and equipment, see wallet gap, PM compliance, and open tickets update live, then generate a prioritized weekly call plan. Cloudflare Workers, $0 Demo Mode, optional BYOK. | ✅ Live · [Live demo](https://territory-coverage-map-ai.apexridepartners.workers.dev) |
+| 3 | **Parts & Service Manual RAG Assistant** | Answers parts and service questions from manuals, citing the source passages so a counter or service advisor can check every answer. | 📋 Planned |
+| 4 | **Operations KPI Briefing Pipeline** | Scheduled pipeline that turns parts and service KPI data into a short weekly briefing for managers, with anomaly flags. | 📋 Planned |
+| 5 | **Parts & Work-Order MCP Server / Eval Harness** | MCP server that exposes synthetic parts catalog and work-order tools to agents, plus an evaluation harness that scores tool use and output quality. | 📋 Planned |
 
 ## Tech Stack
 
