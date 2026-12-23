@@ -2,13 +2,13 @@
 
 **Operations & Aftermarket Leader · Applied AI Builder**
 
-I have spent 20+ years running parts, service, and customer support operations for heavy equipment and industrial power. Now I build and ship applied AI tools that form a cohesive **Aftermarket Revenue Generation Suite** — turning operational bottlenecks across sales, service, and inventory control into live, measurable workflows.
+I have spent 20+ years running parts, service, and customer support operations for heavy equipment and industrial power. Now I build and ship applied AI tools — three working demos across sales territory, service, and inventory that turn operational bottlenecks into live, measurable workflows.
 
-## 3-Pillar Aftermarket Revenue Generation Suite
+## Three Working Demos
 
 Dec 21, 2026 – Mar 20, 2027 · Public repos · 100% synthetic data · Live Cloudflare demos that cost $0 to try (Demo Mode + BYOK)
 
-| Pillar | Repo | Operational Scope | Status |
+| Area | Repo | Operational Scope | Status |
 |--------|------|-------------------|--------|
 | **1. Sales CRM & Territory Mapping** | **[Territory & Aftermarket Coverage Map AI](https://github.com/jmottram-ai/territory-coverage-map-ai)** | Interactive U.S. territory coverage map highlighting Parts Opportunity, fleet risk scoring, PM compliance, and prioritized weekly call plans for sales rep effectiveness. | ✅ Live · [Live demo](https://map.jmottram-ai.com) |
 | **2. Customer Service Lifecycle** | **[Service Ticket & Quote Triage AI](https://github.com/jmottram-ai/service-ticket-triage-ai)** | Service intake & triage workflow classifying breakdowns, warranty flags, probable parts, next actions, and customer-ready draft replies (expanding across estimate, approval, scheduling, and invoicing). | ✅ Live · [Live demo](https://triage.jmottram-ai.com) |
@@ -16,7 +16,7 @@ Dec 21, 2026 – Mar 20, 2027 · Public repos · 100% synthetic data · Live Clo
 
 ### Planned Extensions
 
-**Near term — deepen the three core pillars**
+**Near term — deepen the three core demos**
 - **Customer Service Lifecycle** ([triage.jmottram-ai.com](https://triage.jmottram-ai.com)) — Extend intake triage across the full service journey: estimate and quote drafting, customer approval, scheduling, and invoicing hand-off.
 - **Sales CRM & Rep Effectiveness** ([map.jmottram-ai.com](https://map.jmottram-ai.com)) — Build on the coverage map with account follow-up tracking, call-plan outcomes, and rep activity visibility.
 - **Purchasing & PO Controls** ([inventory.jmottram-ai.com](https://inventory.jmottram-ai.com)) — Carry reorder recommendations through to purchase-order review: supplier consolidation, approval checkpoints, and open-PO visibility.
